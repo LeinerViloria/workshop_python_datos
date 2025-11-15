@@ -1,0 +1,34 @@
+id,nombre,edad,ciudad,salario
+1,  Juan ,25.0,Bogotá,34820
+2,MARIA,-5.0,medellin,30891
+2,MARIA,32.0,Medellin,54629
+3,pedro,45.0,CALI,25269
+4,,28.0,,76095
+5,Ana,,bogota,63880
+6,,150.0,,68467
+7,Luis,33.0,Cali,28320
+8,Sofia,200.0,Barranquilla,69589
+9,Carlos,52.0,,73998
+10,Laura,30.0,Bucaramanga,30740
+1,  Juan ,25.0,Bogotá,55897
+2,MARIA,-5.0,medellin,78565
+2,MARIA,32.0,Medellin,50930
+3,pedro,45.0,CALI,77233
+4,,28.0,,37285
+5,Ana,,bogota,34380
+6,,150.0,,31360
+7,Luis,33.0,Cali,25398
+8,Sofia,200.0,Barranquilla,75830
+9,Carlos,52.0,,25529
+10,Laura,30.0,Bucaramanga,75756
+1,  Juan ,25.0,Bogotá,49062
+2,MARIA,-5.0,medellin,56686
+2,MARIA,32.0,Medellin,37451
+3,pedro,45.0,CALI,69178
+4,,28.0,,26937
+5,Ana,,bogota,76416
+6,,150.0,,59886
+7,Luis,33.0,Cali,69699
+8,Sofia,200.0,Barranquilla,30860
+9,Carlos,52.0,,45142
+10,Laura,30.0,Bucaramanga,45279
